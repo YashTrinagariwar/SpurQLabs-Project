@@ -1,0 +1,22 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "nodemon server.js"
+  },
+  "dependencies": {
+    "bson": "^5.5.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "gridfs-stream": "^1.1.1",
+    "mongodb": "^5.9.0",
+    "mongoose": "^7.6.1",
+    "multer": "^2.0.2",
+    "multer-gridfs-storage": "^5.0.2",
+    "nodemon": "^3.1.10"
+  }
+}
