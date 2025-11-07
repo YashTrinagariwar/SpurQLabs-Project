@@ -1,0 +1,99 @@
+.header{
+    color: #211C37;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    margin-bottom: 20px;
+}
+
+.input-error {
+    padding-bottom: 20px;
+}
+
+.small-headers {
+    color: var(--text-100-dark, #05000F);
+    font-family: Poppins;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.custom-dropdown {
+    display: inline-block;
+    position: relative;
+    width: 100%;
+}
+
+.custom-select {
+    display: block;
+    width: 100%;
+    padding: 0.375rem 0.75rem;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #495057;
+    background-color: #fff;
+    background-clip: padding-box;
+    border: 1px solid #ced4da;
+    border-radius: 0.25rem;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.custom-select:focus {
+    border-color: #80bdff;
+    outline: 0;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+
+.file-upload {
+    /* text-align: center; */
+    border: 1px dashed #9566E8;
+    border-radius: 16px;
+    padding: 10px;
+    position: relative;
+    cursor: pointer;
+}
+
+.file-upload input {
+    display: block;
+    position: absolute;
+    cursor: pointer;
+}
+
+.error_msg {
+  color: red;
+}
+
+
+.cancel-btn,.cancel-btn:hover {
+    border: 1px solid var(--text-30-grey, #B7B3C0);
+    border-radius: 55px;
+    color: var(--text-30-grey, #B7B3C0);
+    font-family: poppins;
+    height: 10%;
+    width: 100%;
+    position: relative;
+    text-align: center;
+    text-decoration: none;
+    user-select: none;
+
+}
+
+
+.add-btn,
+.add-btn:hover {
+    background: var(--Primary-60, #9566E8);
+    color: white !important;
+    font-family: poppins;
+    height: 10%;
+    border-radius: 32px;
+    width: 100%;
+    position: relative;
+    text-align: center;
+    text-decoration: none;
+    user-select: none;
+}
